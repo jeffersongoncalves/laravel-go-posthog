@@ -2,6 +2,10 @@
 
 # Laravel Go PostHog
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-posthog?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-posthog/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-posthog/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-posthog/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-posthog?style=flat-square)](LICENSE.md)
+
 PostHog client for [Laravel for Go](https://go.laravel.com): event capture (single and batch), identify, alias, feature flags, and the project API (persons, HogQL, insights, session recordings).
 
 Go port of [jeffersongoncalves/laravel-posthog](https://github.com/jeffersongoncalves/laravel-posthog). Failures are a `*posthog.APIError` whose `Message` comes from the body's `detail`, `message` or `error`.
